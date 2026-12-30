@@ -1,9 +1,9 @@
 
-# 📊 RS TELECOME – Business Sales Analysis Dashboard (2021–2024)
+# 📊 RS TELECOME – Mobile Shop Sales Analysis Dashboard (2021–2024)
 
 ## 🚀 Project Overview
 
-This project presents an interactive Business Sales Analysis Dashboard developed using **Microsoft Power BI**.
+This project presents an interactive Mobile Shop Sales Analysis Dashboard developed using **Microsoft Power BI**.
 
 The dashboard analyzes four years of business data (2021–2024) to understand sales performance, product trends, customer behavior, and business insights.
 
@@ -48,6 +48,7 @@ The dashboard analyzes four years of business data (2021–2024) to understand s
 - Data Visualization
 - Business Intelligence
 - Interactive Dashboard Design
+- Power Query 
 
 ## 🎯 Project Objective
 
